@@ -114,12 +114,19 @@ h1 {
 }
 
 .footer {
-  min-height: 80px;
-  display: flex;
-  align-items: center;
+  padding: 24px 0;
   border-top: 1px solid #d5d9d7;
   color: #687584;
   font-size: 12px;
+  line-height: 1.6;
+}
+
+.footer p {
+  margin: 0 0 8px;
+}
+
+.footer p:last-child {
+  margin-bottom: 0;
 }
 
 @media (max-width: 700px) {
