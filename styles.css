@@ -49,12 +49,13 @@ body {
 main {
   flex: 1;
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .hero {
   width: 100%;
-  padding: 110px 0 130px;
+  padding: 110px 0 90px;
 }
 
 .hero-copy {
@@ -80,10 +81,35 @@ h1 {
 }
 
 .intro {
-  max-width: 500px;
+  max-width: 610px;
   margin: 32px 0 0;
   color: #596675;
   font-size: 17px;
+  line-height: 1.8;
+}
+
+.approach {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) 3fr;
+  gap: 24px;
+  padding: 35px 0 70px;
+  border-top: 1px solid #d5d9d7;
+}
+
+.approach h2 {
+  margin: 5px 0 0;
+  color: #667787;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.approach p {
+  max-width: 610px;
+  margin: 0;
+  color: #596675;
+  font-size: 16px;
   line-height: 1.8;
 }
 
@@ -102,7 +128,13 @@ h1 {
   }
 
   .hero {
-    padding: 100px 0;
+    padding: 90px 0 65px;
+  }
+
+  .approach {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 30px 0 60px;
   }
 
   .intro {
